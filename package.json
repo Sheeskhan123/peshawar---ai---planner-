@@ -1,0 +1,17 @@
+{
+  "name": "peshawar-ai-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Peshawar AI Planner — GDG BuildSprint Category 4: Local Experiences",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c emerald,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
+    "test": "npm --prefix server test",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

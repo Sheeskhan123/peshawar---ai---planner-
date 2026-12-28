@@ -1,0 +1,12 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+server/dist
+.git
+.env
+server/.env
+**/.env
+server/data/trips-store.json
+*.log
+docs
