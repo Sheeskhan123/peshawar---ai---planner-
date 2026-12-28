@@ -96,3 +96,32 @@ An editorial, multi-step AI local experience planner built with **React, TypeScr
 ## Cloud Run Deployment (GDG BuildSprint · `asia-south1`)
 
 See [CLOUD_RUN_DEPLOYMENT.md](file:///d:/shees%20project/docs/CLOUD_RUN_DEPLOYMENT.md) for full documented commands using the organizer-credited Google Cloud project, Application Default Credentials (`GOOGLE_GENAI_USE_VERTEXAI=true`), `GOOGLE_CLOUD_LOCATION=global`, and Cloud Run `--region asia-south1`. Do not deploy or activate billing without approval.
+
+## Verified test results
+
+
+> peshawar-ai-planner@1.0.0 test
+> npm --prefix server test
+
+
+> peshawar-ai-planner-server@1.0.0 test
+> tsx --test src/__tests__/planner.test.ts
+
+◇ injected env (7) from .env
+✔ Datasets: 26 clearly labeled fictional venues and separate mock transport dataset (1.3774ms)
+✔ Opening Hours Validation: rejects closed day, out-of-hours, and Friday prayer overlaps (0.3876ms)
+✔ Accessibility & Offer Validation: enforces mobility constraints and calculates child/senior discounts (0.3614ms)
+✔ Mock Transport Selection & Budget Tool Math: chooses capable vehicle and matches arithmetic (0.3442ms)
+✔ Dual Itinerary Generation & Recommendation: returns two valid distinct 4-stop options including Friday prayer windows (57.7701ms)
+✔ Official Demo Flow: Family of 5 (2 kids, 1 elderly limited walk, Rs 8,000) + 2 completed stops + rain & closure (6.4965ms)
+✔ Dynamic Replan: Stop completion + extra guest + budget change preserve completed spend (2.8417ms)
+✔ Validation Schemas & Tool Search: enforce constraints cleanly (0.688ms)
+✔ Mock Transport query tool outputs valid leg distances and fares (0.1717ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1640.3338
